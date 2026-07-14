@@ -1,0 +1,23 @@
+[
+    {
+        "company": "PT Infomedia Solusi Humanika - BPO PT Telkom Indonesia Reg IV",
+		"logo":"images/telkom.png",
+        "position": "Staff Billing and Payment Collection",
+        "year": "2024 - Present",
+        "description": "Bertanggung jawab atas pembuatan, penerbitan, validasi, dan penyesuaian (billing adjustment) tagihan pelanggan, menyusun laporan harian mutasi bank dan uang titipan pelanggan menggunakan Microsoft Excel serta Spreadsheet/OneDrive, melakukan rekonsiliasi data billing, serta menangani dan menganalisis keluhan pelanggan dengan memberikan solusi yang tepat sesuai kebijakan perusahaan."
+    },
+	{
+        "company": "PT. Akbar Putra Mandiri (APM Logistics)",
+		"logo":"images/apm.png",
+        "position": "Finance Staff",
+        "year": "2023 - 2024",
+        "description": "Melakukan rekap dan pengelolaan data penjualan dengan menggunakan Ms Excel. Identifikasi mutasi bank dengan pencocokan invoice pelanggan. Melakukan Pengarsipan nota dan resi penjualan yang akan di kirimkan ke HO setiap minggunya."
+    },
+    {
+        "company": "Beasiswa Produktif BAZNAS Kota Semarang",
+		"logo":"images/baznas.png",
+        "position": "Anggota",
+        "year": "2021 - 2023",
+        "description": "Berperan aktif dalam kegiatan BAZNAS Kota Semarang, meliputi program tanggap bencana, pengelolaan data mustahik, pendistribusian bantuan, Report hasil penjualan dan riset pasar program zchicken kota semarang."
+    }
+]

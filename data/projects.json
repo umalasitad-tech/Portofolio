@@ -1,0 +1,26 @@
+[
+    {
+        "title": "Program Pengembangan Mustahik bidang Kewirausahaan - ZChicken Kota Semarang",
+        "year": "2022",
+        "role": "Admin",
+        "description": "Berperan aktif dalam mendorong kemajuan program zchicken melalui pengelolaan administratif dan peninjauan program dengan rekonsiliasi bersama vendor dan mustahik",
+        "image": "images/ZC.png",
+        "link": "https://example.com/solar-water"
+    },
+    {
+        "title": "Kegiatan KKN Tematik Kampus Merdeka",
+        "year": "2020",
+        "role": "Anggota",
+        "description": "Turut Aktif dalam kegiatan KKN Tematik yang diadakan Kementerian Pendidikan dan Politeknik Negeri Semarang selama 3 bulan, dengan membantu para warga Ambarawa (kec Jambu) dalam berwirausaha",
+        "image": "images/kkn.png",
+        "link": "https://example.com/assembly-optimization"
+    },
+	{
+        "title": "Judul Skripsi Effect of Sales, Current Ratio, Debt to Assets Ratio and Company Size on Company Profitability ",
+        "year": "2022",
+        "role": "Creator",
+        "description": "Penelitian  ini  didasarkan  pada  permasalahan  perusahaan  sektor  properti  dan  real  estateyang  terdaftar  di  Bursa  Efek Indonesia  (BEI)  yaitu  penurunan  profitabilitas  perusahaanperiode2017–2021.Penelitianinibertujuanuntukmengetahuipengaruhvariabelindependen  yaitu  Penjualan, Current  Ratio (CR), Debt  to  Assets  Ratio (DAR),  danUkuran Perusahaan  terhadap Profitabilitas  pada  Perusahaan.",
+        "image": "images/skripsi.png",
+        "link": "https://garuda.kemdiktisaintek.go.id/author/view/5747556"
+    }
+]

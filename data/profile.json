@@ -1,0 +1,32 @@
+{
+    "name": "Umalasita Dewi - Billing and Payment Collection Staff",
+    "description": "Lulusan Administrasi Bisnis Terapan yang memiliki pengalaman pekerjaan di bidang finance, billing payment dan collection. Serta memiliki achivment menjadi Top 5 Best Intern di PT Telkom Reg IV. Seorang yang jujur, disiplin, bertanggung jawab, serta memiliki skill komunikasi yang baik, serta membuka peluang jenjang karir yang baik.",
+    "profileImage": "images/uma.jpg",
+    "email": "umalasitad@gmail.com",
+    "phone": "+62 895-322-179-745",
+    "socialMedia": [
+        {
+            "platform": "Linkedin",
+            "url": "https://www.linkedin.com/in/umalasita-dewi-2b46803b0"
+        },
+        {
+            "platform": "Instagram",
+            "url": "https://instagram.com/umastd_"
+        }
+    ],
+    "cv": {
+			"text": "Download CV",
+			"file": "docs/CV_Umalasita_.pdf",
+			"icon": "fas fa-file-pdf"
+	},
+    "skills": [
+    {"name": "Microsoft Office", "icon": "fas fa-heart-word", "level": 80},
+    {"name": "Administration and Archiving", "icon": "fas fa-microchip", "level": 85},
+    {"name": "Account Management", "icon": "fas fa-wifi", "level": 90},
+    {"name": "Problem Solving", "icon": "fas fa-microchip", "level": 85},
+    {"name": "Reporting and Presentation", "icon": "fas fa-file-word", "level": 80},
+    {"name": "Analytical Skills", "icon": "fas fa-file-word", "level": 80},
+    {"name": "Finance", "icon": "fas fa-file-word", "level": 80}
+       
+]
+}
